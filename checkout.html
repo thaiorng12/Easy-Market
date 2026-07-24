@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy-market | Checkout</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo remove background.png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="homepage.html" class="brand-logo">
+        <img src="images/logo remove background.png" width="100px" alt="brand-logo">
+        <h4>Shopping Center</h4>
+      </a>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="categorie.html">Categories</a></li>
+        <li><a href="Newarrival.html">New Arrivals</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+      <div class="nav-actions"><button class="cart-btn" aria-label="Shopping Cart">🛒<span class="cart-badge">2</span></button></div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <h1>Checkout</h1>
+      <p>Fill in your shipping details and choose your preferred payment method.</p>
+    </section>
+
+    <section class="form-grid">
+      <form action="payment.html" class="form-card">
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your full name" required>
+        <label>Email</label>
+        <input type="email" name="email" placeholder="you@example.com" required>
+        <label>Phone</label>
+        <input type="tel" name="phone" placeholder="Phone number" required>
+        <label>Address</label>
+        <textarea name="address" rows="4" placeholder="Delivery address" required></textarea>
+        <button type="submit" class="cta-btn">Continue to Payment</button>
+      </form>
+      <div class="summary-card">
+        <h3>Checkout Summary</h3>
+        <div class="summary-row"><span>iPhone 17 Pro Max 1TB Orange</span><strong>$1,299.00</strong></div>
+        <div class="summary-row"><span>ADIDAS Originals Women Casual Shoes</span><strong>$99.99</strong></div>
+        <div class="summary-row"><span>Total</span><strong>$1,398.99</strong></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy-market | Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo remove background.png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="homepage.html" class="brand-logo">
+        <img src="images/logo remove background.png" width="100px" alt="brand-logo">
+        <h4>Shopping Center</h4>
+      </a>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="categorie.html">Categories</a></li>
+        <li><a href="Newarrival.html">New Arrivals</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+      <div class="nav-actions"><button class="cart-btn" aria-label="Shopping Cart">🛒<span class="cart-badge">2</span></button></div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <h1>Welcome Back</h1>
+      <p>Sign in to manage your profile, orders, and saved favorites.</p>
+    </section>
+
+    <section class="form-grid">
+      <form action="profile.html" class="form-card">
+        <label>Email</label>
+        <input type="email" name="email" required>
+        <label>Password</label>
+        <input type="password" name="password" required>
+        <button type="submit" class="cta-btn">Sign In</button>
+      </form>
+      <div class="info-card">
+        <h3>New here?</h3>
+        <p>Create an account to save your address and track orders faster.</p>
+        <a href="register.html" class="cta-btn cta-btn--inline">Create Account</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

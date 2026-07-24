@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy-market | Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo remove background.png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="homepage.html" class="brand-logo">
+        <img src="images/logo remove background.png" width="100px" alt="brand-logo">
+        <h4>Shopping Center</h4>
+      </a>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="categorie.html">Categories</a></li>
+        <li><a href="Newarrival.html">New Arrivals</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Shopping Cart">🛒
+            <span class="cart-badge">2</span>
+        </button></div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <h1>Your Shopping Cart</h1>
+      <p>Review your selected items, adjust quantities, and continue to checkout.</p>
+    </section>
+
+    <section class="cart-layout">
+      <div class="cart-table">
+        <div class="cart-row">
+          <div><strong>iPhone 17 Pro Max 1TB Orange</strong><br><small>$1,299.00 each</small></div>
+          <div class="quantity-controls"><button class="qty-btn">-</button><span>1</span><button class="qty-btn">+</button></div>
+          <div>$1,299.00</div>
+          <button class="remove-btn">Remove</button>
+        </div>
+        <div class="cart-row">
+          <div><strong>ADIDAS Originals Women Casual Shoes</strong><br><small>$99.99 each</small></div>
+          <div class="quantity-controls"><button class="qty-btn">-</button><span>1</span><button class="qty-btn">+</button></div>
+          <div>$99.99</div>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+      <div class="summary-card">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><strong>$1,398.99</strong></div>
+        <div class="summary-row"><span>Shipping</span><strong>Free</strong></div>
+        <div class="summary-row"><span>Total</span><strong>$1,398.99</strong></div>
+        <a href="checkout.html" class="cta-btn cta-btn--inline">Proceed to Checkout</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

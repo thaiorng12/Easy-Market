@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy-market | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo remove background.png">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <img src="images/logo remove background.png" width="100px" alt="brand-logo">
+        <h4>Shopping Center</h4>
+      </a>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="categorie.html">Categories</a></li>
+        <li><a href="Newarrival.html">New Arrivals</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Shopping Cart">
+          🛒
+          <span class="cart-badge">2</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <header class="hero-section">
+    <div class="hero-banner">
+      <h1>Discover Quality, Delivered Simple.</h1>
+      <p>Explore a carefully curated ecosystem of premium electronics, lifestyle accessories, and daily essentials.</p>
+      <a href="#products" class="cta-btn">Shop Collection</a>
+    </div>
+  </header>
+
+  <section class="categories-section">
+    <h2 class="section-title">Explore Categories</h2>
+    <div class="categories-grid">
+      <a href="Electronics.html" class="category-card">
+        <div class="category-icon">📱</div>
+        <h3>Electronics</h3>
+      </a>
+      <a href="Accessories.html" class="category-card">
+        <div class="category-icon">🎒</div>
+        <h3>Accessories</h3>
+      </a>
+      <a href="Footwear.html" class="category-card">
+        <div class="category-icon">👟</div>
+        <h3>Footwear</h3>
+      </a>
+      <a href="HomeAppliances.html" class="category-card">
+        <div class="category-icon">🏠</div>
+        <h3>Home Appliances</h3>
+      </a>
+    </div>
+  </section>
+
+  <main class="products-section" id="products">
+    <h2 class="section-title">Trending Products</h2>
+    <div class="products-grid">
+
+      <article class="product-card">
+        <div class="product-image-container">
+          <span class="product-tag">Hot</span>
+          <span class="product-image-placeholder">
+            <img src="icon/canon.png" alt="iPhone 17 Pro Max" height="200px" class="product-image">
+          </span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Electronics</span>
+            <h3 class="product-title">Canon EOS R5 Mark II </h3>
+            <div class="product-price-row">
+              <span class="price">$555.00 <del>$666.00</del></span>
+            <a href="cart.html" class="add-to-cart-btn">Add to Cart</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Louis Vuitton LV Initiales Reversible Belt" data-price="233.99" data-image="icon/Louis-Vuitton-LV-Initiales-40MM-Reversible-Belt-w-Box.png">
+        <div class="product-image-container">
+          <span class="product-image-placeholder">
+            <img src="icon/Louis-Vuitton-LV-Initiales-40MM-Reversible-Belt-w-Box.png" alt="Louis Vuitton belt" height="260px" class="product-image">
+          </span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Accessories</span>
+          <h3 class="product-title">Louis Vuitton LV Initiales Reversible Belt</h3>
+          <div class="product-price-row">
+            <span class="price">$233.99</span>
+            <a href="cart.html" class="add-to-cart-btn">Add to Cart</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="ADIDAS Originals Women Casual Shoes" data-price="99.99" data-image="icon/ADIDAS-Originals-Women-Casual-Shoes-.png">
+        <div class="product-image-container">
+          <span class="product-image-placeholder">
+            <img src="icon/ADIDAS-Originals-Women-Casual-Shoes-.png" alt="ADIDAS Originals shoes" height="250px" class="product-image">
+          </span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Footwear</span>
+          <h3 class="product-title">ADIDAS Originals Women Casual Shoes</h3>
+          <div class="product-price-row">
+            <span class="price">$99.99 <del>$129.99</del></span>
+            <a href="cart.html" class="add-to-cart-btn">Add to Cart</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-name="Xiaomi Robot Vacuum S20" data-price="94" data-image="icon/Xiaomi Robot Vacuum S20.png">
+        <div class="product-image-container">
+          <span class="product-image-placeholder">
+            <img src="icon/Xiaomi Robot Vacuum S20.png" alt="Xiaomi Robot Vacuum S20" class="product-image">
+          </span>
+        </div>
+        <div class="product-info">
+          <span class="product-category">Home Appliances</span>
+          <h3 class="product-title">Xiaomi Robot Vacuum S20</h3>
+          <div class="product-price-row">
+            <span class="price">$94.00</span>
+            <a href="cart.html" class="add-to-cart-btn">Add to Cart</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+      <footer>
+    <div class="row">
+        <div class="col-2" id="qr">
+            <h3>Get the App</h3>
+            <img src="images/qr_code_app.png" width="75px">
+        </div>
+        <div class="col-2">
+            <h3>Loyalty</h3>
+            <p>Membership & Benifits</p>
+        </div>
+        <div class="col-2">
+            <h3>Follow us</h3>
+            <a href="#">Facebook</a><br>
+            <a href="#">Instagram</a><br>
+            <a href="#">Twitter</a>
+            <a href="#">Youtube</a>
+        </div>
+        <div class="col-2">
+            <h3>Customer Service</h3>
+            <a href="#">Online exchange Policy</a><br>
+            <a href="#">Privacy Policy</a><br>
+            <a href="#">FAQs & Guides</a>
+            <a href="#">Find a <strong>Store</strong></a>
+        </div>
+        <div class="col-2">
+            <h3>Contact Us</h3>
+            <p>Phone : +85512 345 678</p>
+            <p>Email : Shopping168@gmail.com</p>
+        </div>
+        <div class="col-2">
+            <h3>We Accept</h3>
+            <img src="images/We-accept-payment–for-web-footer-2.png" width="250px">
+        </div>
+    </div>
+    </footer>
+</body>
+</html>

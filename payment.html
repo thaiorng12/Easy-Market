@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy-market | Payment</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/logo remove background.png">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="homepage.html" class="brand-logo">
+        <img src="images/logo remove background.png" width="100px" alt="brand-logo">
+        <h4>Shopping Center</h4>
+      </a>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="categorie.html">Categories</a></li>
+        <li><a href="Newarrival.html">New Arrivals</a></li>
+        <li><a href="Aboutus.html">About Us</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+      <div class="nav-actions"><button class="cart-btn" aria-label="Shopping Cart">🛒<span class="cart-badge">2</span></button></div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="page-hero">
+      <h1>Payment Method</h1>
+      <p>Select a payment option to complete your order securely.</p>
+    </section>
+
+    <section class="form-grid">
+      <form action="order-confirmation.html" class="form-card">
+        <div class="payment-option"><input type="radio" name="payment" value="Credit Card" checked><strong>Credit Card</strong></div>
+        <div class="payment-option"><input type="radio" name="payment" value="PayPal"><strong>PayPal</strong></div>
+        <div class="payment-option"><input type="radio" name="payment" value="Cash on Delivery"><strong>Cash on Delivery</strong></div>
+        <label>Card Number</label>
+        <input type="text" placeholder="1234 5678 9012 3456">
+        <label>Expiry</label>
+        <input type="text" placeholder="MM/YY">
+        <label>CVV</label>
+        <input type="text" placeholder="123">
+        <button type="submit" class="cta-btn">Place Order</button>
+      </form>
+      <div class="summary-card">
+        <h3>Payment Summary</h3>
+        <div class="summary-row"><span>Items</span><strong>2</strong></div>
+        <div class="summary-row"><span>Total</span><strong>$1,398.99</strong></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
